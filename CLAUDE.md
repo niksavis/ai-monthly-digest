@@ -20,6 +20,9 @@ files.
 - `styles.css` — all styling, shared by every deck
 - `months/YYYY-MM/index.html` — one month's deck
 - `months/YYYY-MM/script.js` — deck behavior; **identical in every month**, copied not shared
+- `.claude/` — Claude Code project settings (permissions, output style), copied from the
+  basicly repo; not part of the site. Per-machine overrides go in the ignored
+  `.claude/settings.local.json`.
 
 ## Building a month
 
